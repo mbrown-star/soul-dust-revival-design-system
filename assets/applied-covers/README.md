@@ -70,7 +70,7 @@ The checks above that once relied on someone remembering them are now enforced, 
 | Benedictions, Blessings & Doxologies: From Dust to Doxology (replaces the 14-page Scriptural Catalog cover: Topical Study, 8.5x11, 14pp, blank spine, Navy `#1e2733`) | Topical Study | 8.5x11 | 176 | 0.44in | Sapphire `#15264a` |
 | Colossians: The All-Sufficient Christ | Book Study | 6x9 | 201 | 0.5025in | Regal `#211b47` |
 | Confession & Repentance (Part Three) | Topical Study | 8.5x11 | 127 | 0.3175in | Marrow `#211b16` |
-| Dust, Breath, Fall, Promise: A Study in Genesis 1–17 | Topical Study | 8.5x11 | 168 | 0.42in | Peat `#2e2a18` |
+| Dust, Breath, Fall, Promise: A Study in Genesis 1–17 (6x9 rebuild of 2026-12-04, copy file `genesis-part-1`; replaces the Topical Study cover: 8.5x11, 168pp, 0.42in) | Book Study | 6x9 | 185 | 0.4625in | Peat `#2e2a18` |
 | Dusty and Holy: A Twelve-Week Walk Through Hebrews 8–10 | Topical Study | 8.5x11 | 161 | 0.4025in | Veil `#3a1b32` |
 | Dusty but Hopeful: A Twelve-Week Walk Through Romans 6–8 | Topical Study | 8.5x11 | 159 | 0.3975in | Tannin `#4a2318` |
 | Ecclesiastes: Dust and Vapor | Book Study | 6x9 | 195 | 0.4875in | Umber `#3a281c` |
@@ -88,7 +88,7 @@ The checks above that once relied on someone remembering them are now enforced, 
 | Out of the Dust (Part One) | Topical Study | 8.5x11 | 219 | 0.5475in | Soil `#241a12` |
 | Philippians: Joy from the Dust in Christ Alone | Book Study | 6x9 | 178 | 0.445in | Char `#1c1611` |
 | Prayer | Topical Study | 8.5x11 | 195 | 0.4875in | Smolder `#3d1c0c` |
-| Promise, Struggle, Exile, Providence: A Study in Genesis 18–50 | Topical Study | 8.5x11 | 187 | 0.4675in | Basalt `#2a2530` |
+| Promise, Struggle, Exile, Providence: A Study in Genesis 18–50 (6x9 rebuild of 2026-12-04, copy file `genesis-part-2`; replaces the Topical Study cover: 8.5x11, 187pp, 0.4675in) | Book Study | 6x9 | 234 | 0.585in | Basalt `#2a2530` |
 | Revive Me: A Journey Out of the Dust | Book (single-volume hardcover) | 6x9 | 234 | 0.711in (KDP hardcover; computed for 232pp, recheck for 234) | Ochre `#3e2c0e` |
 | The Gospel | Topical Study | 8.5x11 | 156 | 0.39in | Garnet `#2e1013` |
 | The Holy Spirit | Topical Study | 8.5x11 | 151 | 0.3775in | Deep Teal `#12302c` |
