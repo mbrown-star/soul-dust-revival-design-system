@@ -1,5 +1,16 @@
 repo: mbrown-star/study-platform-scaffold
 branch: main
+## Sync from Claude design system: Genesis Parts One and Two rebuilt as 6x9 Book Studies
+date: 2026-12-05
+- Covers (Drive → design system + repo): two new copy files appeared in Claude Code Covers on 2026-12-04, `genesis-part-1.json` (Dust, Breath, Fall, Promise) and `genesis-part-2.json` (Promise, Struggle, Exile, Providence). Both titles were rebuilt as 6x9 Book Studies after a 2026-12-04 team decision; each keeps its earlier ground (Peat `#2e2a18`, Basalt `#2a2530`).
+- `assets/applied-covers/titles/genesis-part-1.json` and `genesis-part-2.json` added, byte-for-byte from Drive.
+- `assets/applied-covers/README.md`: the two Genesis register rows now describe the 6x9 rebuilds (Book Study, 6x9, 185pp / 0.4625in and 234pp / 0.585in) and record the 8.5x11 Topical Study covers they replace, the same way the Benedictions row does.
+- `CHANGELOG.md`: new 2026-12-05 entry (same text as the Claude system's).
+- Checked: `gen_covers.py` → `render.py` → `verify_covers.py` on both new keys: exit 0, 39 pass / 0 fail; back-panel lowest text 3.39in above the trim on both, matching the Drive build notes. Not compared with a shipped PDF: the 6x9 cover PDFs aren't in Drive yet (each folder still holds only the older 8.5x11 PDF).
+- Not changed: the README's classification example still uses "Genesis 1–17" as a bounded-range Topical Study; the build notes say it needs updating for the team decision, which is left for Matt.
+- Design system → repo: nothing else to port (`CHANGELOG.md`, `tokens.json` and the applied-covers scripts already match).
+- Web app: no color or font change, so study-platform-scaffold needed no update.
+
 ## Sync from Claude design system: cover pipeline restored, grounds 39–43
 date: 2026-11-18
 - `CHANGELOG.md` copied verbatim (two 2026-11-17 entries: cover pipeline brought back in line with the shipped covers; grounds 39–43 added).

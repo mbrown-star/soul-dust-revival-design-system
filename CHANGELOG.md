@@ -2,6 +2,13 @@
 
 Newest first. Dates before 2026-10-01 are approximate, reconstructed from the old READMEs. Each entry says what changed and why. The current rules are in the README and each group's README. Detailed per-title build notes for finished covers are in the shared drive under *Claude Code Covers → <title> → Build notes*.
 
+## 2026-12-05: Genesis Parts One and Two rebuilt as 6x9 Book Studies
+- Dust, Breath, Fall, Promise (Genesis Part One) cover added: Book Study, 6x9, 185pp, ground Peat `#2e2a18`.
+- Promise, Struggle, Exile, Providence (Genesis Part Two) cover added: Book Study, 6x9, 234pp, ground Basalt `#2a2530`.
+- **Why:** both covers were rebuilt on 2026-12-04 in Claude Code Covers, after the team decided on 2026-12-04 that the two Genesis volumes are Book Studies at 6x9 (together they walk Genesis cover to cover, like John Parts 1–4). Each keeps the ground of its earlier 8.5x11 Topical Study cover.
+- **`applied-covers/titles/genesis-part-1.json`, `genesis-part-2.json` (new):** the copy files from Drive. Spine titles shortened to "Genesis 1–17 · Part One" and "Genesis 18–50 · Part Two" (the full Part Two title came within 0.12in of the trim).
+- **`applied-covers/README.md`:** both register rows now describe the 6x9 rebuilds and record the 8.5x11 covers they replace.
+
 ## 2026-11-18: Cover pipeline guards and Claude Code hooks
 - **Why:** the October cover mistakes (wrong spines from stale page counts on 2026-10-10; a PDF exported from a stale cached image on 2026-10-02; the footer coming back) were each guarded only by a sentence in the README. The checks now stop the build instead, inside the scripts so they also hold in Cowork, where Claude Code hooks don't run.
 - **`applied-covers/guards.py` (new, standard library only):** the shared checks: a PDF page counter, the verification stamp, the README register reader and the footer finder.
